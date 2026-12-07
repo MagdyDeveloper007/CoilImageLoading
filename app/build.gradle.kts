@@ -6,7 +6,9 @@ plugins {
 android {
     namespace = "mohamed.mgd.coilimageloading"
     compileSdk {
-        version = release(37)
+        version = release(37) {
+            minorApiLevel = 2
+        }
     }
 
     defaultConfig {
@@ -49,6 +51,7 @@ dependencies {
     //coil lib.
     implementation(libs.coil.compose)
     implementation(libs.coil.kt.coil.network.okhttp)
+    implementation(libs.transformations)
 
     testImplementation(libs.junit)
     androidTestImplementation(platform(libs.androidx.compose.bom))
